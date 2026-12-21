@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — تطبيق أمان (أمان للعائلة)</title>
+<meta name="description" content="سياسة خصوصية تطبيق أمان للعائلة: تطبيق الابنة com.amaan.app وتطبيق ولي الأمر com.amaan.parent.">
+<style>
+  :root{ --bg:#f7f8fa; --card:#ffffff; --ink:#16181d; --muted:#5c6470; --line:#e3e6ec; --accent:#1d4ed8; --ok:#0f766e; }
+  @media (prefers-color-scheme: dark){ :root{ --bg:#0f1115; --card:#161a21; --ink:#e8eaee; --muted:#a2abb8; --line:#2a3040; --accent:#7aa2ff; --ok:#5eead4; } }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:"Segoe UI","Noto Naskh Arabic","Tahoma",system-ui,-apple-system,sans-serif;line-height:1.85;font-size:17px}
+  .wrap{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+  header{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;margin-bottom:22px}
+  h1{font-size:1.5rem;margin:0 0 10px;line-height:1.5}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:.94rem}
+  .meta b{color:var(--ink);font-weight:600}
+  .badge{display:inline-block;background:var(--ok);color:#fff;border-radius:999px;padding:2px 12px;font-size:.82rem;font-weight:600;vertical-align:middle}
+  section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:16px}
+  h2{font-size:1.12rem;margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  p{margin:0 0 12px} p:last-child{margin-bottom:0}
+  ul{margin:0;padding-inline-start:22px} li{margin-bottom:9px} li:last-child{margin-bottom:0}
+  code{background:rgba(127,127,127,.14);border-radius:6px;padding:1px 6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;direction:ltr;display:inline-block}
+  table{width:100%;border-collapse:collapse;margin:6px 0 0;font-size:.96rem}
+  th,td{text-align:right;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:rgba(127,127,127,.08);font-weight:600} tr:last-child td{border-bottom:none}
+  td code{white-space:nowrap}
+  a{color:var(--accent)}
+  footer{color:var(--muted);font-size:.9rem;text-align:center;margin-top:26px}
+  .note{color:var(--muted);font-size:.92rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>سياسة الخصوصية — تطبيق أمان (أمان للعائلة) <span class="badge">موافقة صريحة على الجهاز</span></h1>
+  <div class="meta">
+    <span><b>آخر تحديث:</b> ٢١ ديسمبر ٢٠٢٦</span>
+    <span><b>معرّف الحزمة:</b> <code>com.amaan.app</code> (تطبيق الابنة) · <code>com.amaan.parent</code> (تطبيق ولي الأمر)</span>
+    <span><b>الإصدار:</b> 0.2.6 · 1.1.4</span>
+  </div>
+</header>
+
+<section>
+  <p class="note">مسودة مبنية على الكود الفعلي لتطبيق الابنة <code>com.amaan.app</code> 0.2.6، وتطبيق الأب <code>com.amaan.parent</code> 1.1.4، وسورس الـrelay (worker.js + schema.sql). كل بند هنا متأكد من الكود إلا ما هو معلَّم صريحًا بأنه غير معروف. لا يوجد في هذا النص أي وعد بسلوك غير منفَّذ في الكود.</p>
+</section>
+
+<section>
+  <h2>مين المسؤول عن البيانات</h2>
+<p>التطبيق بيتثبت على جهازين: <b>جهاز متابَع</b> (فون الابنة) و<b>جهاز متابعة</b> (فون ولي الأمر). البيانات بتروح من الجهاز المتابَع إلى جهاز ولي الأمر عن طريق سيرفر وسيط (relay) بيشغّله صاحب التطبيق. مفيش حساب جوجل ولا حساب على أي خدمة تانية مطلوب.</p>
+</section>
+<section>
+  <h2>البيانات اللي بتتجمع</h2>
+<p>من <b>الجهاز المتابَع</b>:</p>
+  <ul>
+    <li><b>حالة الجهاز:</b> نسبة البطارية، هل بيشحن، هل الشاشة مقفولة، ونوع الشبكة (واي فاي/داتا) — مع وقت التسجيل.</li>
+    <li><b>الموقع:</b> خط العرض وخط الطول ودقة الموقع بالمتر — مع وقت التسجيل.</li>
+    <li><b>الصور:</b> صورة من الكاميرا الأمامية أو الخلفية وقت ما ولي الأمر يطلبها، أو بث قصير من الكاميرا.</li>
+    <li><b>تنبيهات:</b> الخروج من نطاق جغرافي محدد، أو إيقاف الحماية، أو سكوت الجهاز.</li>
+  </ul>
+  <p style="margin-top:14px">من <b>جهاز ولي الأمر</b>:</p>
+  <ul>
+    <li>اسم الجهاز (اللي بيكتبه بنفسه)، ومعرّف جهاز تقني، وبيانات الربط بالجهاز المتابَع.</li>
+    <li>عنوان سيرفر الـrelay اللي بيدخله بنفسه وقت الإعداد.</li>
+  </ul>
+</section>
+<section>
+  <h2>الصور — مش بتتخزن على السيرفر</h2>
+<p>الصور بتتمرر مباشرةً من الجهاز المتابَع لجهاز ولي الأمر وقت ما يكون متصل. السيرفر بيبعت الصورة في اللحظة و<b>مش بيخزّنها</b>. اللي بيتخزن عن الصورة بيانات وصفية بس: نوعها (أمامية/خلفية)، حجمها، وبصمة رقمية (SHA-256) للتأكد إنها وصلت سليمة.</p>
+  <p>لو جهاز ولي الأمر مش متصل وقت التصوير، <b>الصورة بتضيع</b> — مفيش إعادة إرسال لاحق.</p>
+</section>
+<section>
+  <h2>البيانات المخزّنة على الجهاز</h2>
+<p><b>على الجهاز المتابَع:</b> اسم الابنة، عنوان الـrelay، معرّفات الربط، حالة الحماية، مدة التحديث الدوري، مركز ونصف قطر النطاق الجغرافي، إعداد السماح بالصور والبث، سجل بآخر أوامر اتنفذت، وسجل الموافقة (إنها مقبولة + وقت الموافقة + نسخة نص الموافقة). الصور بتتخزن مؤقتًا لحظة التصوير وبعدها بتتبعت.</p>
+  <p><b>على جهاز ولي الأمر:</b> عنوان الـrelay، اسم الجهاز، معرّفات الربط، نسخة من الأحداث الواردة (وفيها الموقع)، وإعدادات العرض.</p>
+  <p><b>النسخ الاحتياطي:</b> التطبيقين فيهم <code>allowBackup="false"</code> — يعني أندرويد مش بيعمل نسخة احتياطية تلقائية لبياناتهم.</p>
+</section>
+<section>
+  <h2>اللي بيتخزن على السيرفر ومدة الاحتفاظ</h2>
+<p>السيرفر بيخزّن في قاعدة بيانات: الأجهزة وأدوارها، أوامر ولي الأمر، الأحداث (حالة/موقع/تنبيه/بيانات وصفية للصور)، أكواد الربط المؤقتة، وسجل إجراءات إداري.</p>
+  <ul>
+    <li><b>أكواد الربط</b> مؤقتة وبتنتهي صلاحيتها.</li>
+    <li><b>أحداث الحالة والموقع</b> بتتخزن <b>بدون مدة حذف تلقائي حاليًا</b> — يعني بتفضل لحد ما تتمسح يدويًا من مشغّل الخدمة.</li>
+    <li><b>الصور</b> لا تُخزَّن إطلاقًا (بند ٣).</li>
+  </ul>
+</section>
+<section>
+  <h2>أطراف تالتة</h2>
+<ul>
+    <li><b>Cloudflare:</b> استضافة سيرفر الـrelay وقاعدة البيانات. البيانات بتمر وتتخزن على بنيتهم التحتية.</li>
+    <li><b>خدمة بلاطات الخريطة</b> (<code>tiles.openfreemap.org</code> بشكل افتراضي، وقابل للتغيير من الإعدادات): جهاز ولي الأمر بيجيب منها صور الخريطة، وهي بتشوف عنوان IP والمنطقة اللي بتتعرض على الخريطة.</li>
+    <li><b>مفيش</b> أي خدمة تحليلات أو إعلانات أو تتبّع. التطبيقين مفيهمش Firebase ولا Google Analytics ولا AdMob ولا أي SDK إعلاني، ولا بيقروا المعرّف الإعلاني للجهاز.</li>
+  </ul>
+</section>
+<section>
+  <h2>الموافقة والتحكم</h2>
+<p>الجهاز المتابَع بيعرض شاشة موافقة صريحة قبل أي تشغيل، بتشرح: الكاميرا عند الطلب، والموقع الأوتوماتيك كل ٣٠ دقيقة (افتراضيًا)، ورجوع الحماية بعد إعادة التشغيل. <b>من غير موافقة، التطبيق مش بيعمل أي حاجة.</b> الموافقة مسجّلة بوقتها ونسخة نصها، وصاحب الجهاز يقدر يسحبها من الإعدادات في أي وقت، وساعتها الحماية بتتوقف.</p>
+  <p>كذلك صاحب الجهاز المتابَع يقدر يقفل طلبات الصور والبث من الإعدادات، ويغيّر مدة التحديث الدوري أو يوقفها.</p>
+</section>
+<section>
+  <h2>الحذف</h2>
+<ul>
+    <li><b>من الجهاز:</b> مسح بيانات التطبيق أو إلغاء تثبيته بيمسح كل اللي متخزّن عليه.</li>
+    <li><b>إلغاء الربط:</b> بيتم من جهاز ولي الأمر، وبيوقف الجهاز المتابَع ويلغي الأوامر المعلّقة.</li>
+    <li><b>من السيرفر:</b> <b>مفيش حاليًا خاصية حذف لبيانات الأسرة من السيرفر</b>، وإلغاء الربط مش بيمسح الأحداث المخزّنة. لو محتاج حذف بياناتك من السيرفر، تواصل معنا (بند ١٠).</li>
+  </ul>
+</section>
+<section>
+  <h2>الأطفال</h2>
+<p>التطبيق مخصّص للاستخدام العائلي بموافقة صريحة من صاحب الجهاز المتابَع. التطبيق مش بيشتغل من غير الموافقة دي، وبيتعرض إشعار ثابت على الجهاز طول ما الحماية شغالة.</p>
+</section>
+<section>
+  <h2>التواصل والتغييرات</h2>
+<p>لأي سؤال عن البيانات أو لطلب حذف: <a href="https://github.com/elsayedabosama1-cmyk/policies/issues" rel="noopener">صفحة الدعم</a>. أي تغيير في هذه السياسة هيتم نشره في نفس المكان مع تاريخ التحديث.</p>
+</section>
+
+<footer>سياسة الخصوصية — تطبيق أمان (أمان للعائلة)</footer>
+</div>
+</body>
+</html>
