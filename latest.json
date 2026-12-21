@@ -20,10 +20,10 @@
             "apk": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/download/photo-cleaner-1.4-build11-ee5f2467/photo-cleaner-1.4-build11-ee5f2467.apk"
         },
         "montage-studio": {
-            "version": "0.24.1",
-            "versionCode": 38,
-            "url": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/tag/MontageStudio-0.24.1-release-38",
-            "apk": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/download/MontageStudio-0.24.1-release-38/MontageStudio-0.24.1-release-38.apk"
+            "version": "0.24.2",
+            "versionCode": 39,
+            "url": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/tag/MontageStudio-0.24.2-release-39",
+            "apk": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/download/MontageStudio-0.24.2-release-39/MontageStudio-0.24.2-release-39.apk"
         }
     }
 }
