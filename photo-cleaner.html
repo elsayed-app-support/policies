@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — منظف الملفات (Photo Cleaner)</title>
+<meta name="description" content="سياسة خصوصية تطبيق منظف الملفات (Photo Cleaner): تطبيق يعمل على جهازك بالكامل، لا يجمع ولا يرسل أي بيانات.">
+<style>
+  :root{
+    --bg:#f7f8fa; --card:#ffffff; --ink:#16181d; --muted:#5c6470; --line:#e3e6ec;
+    --accent:#1d4ed8; --ok:#0f766e;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1115; --card:#161a21; --ink:#e8eaee; --muted:#a2abb8; --line:#2a3040; --accent:#7aa2ff; --ok:#5eead4; }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI","Noto Naskh Arabic","Tahoma",system-ui,-apple-system,sans-serif;
+    line-height:1.85; font-size:17px;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+  header{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:22px 22px 18px; margin-bottom:22px;
+  }
+  h1{font-size:1.5rem;margin:0 0 10px;line-height:1.5}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:.94rem}
+  .meta b{color:var(--ink);font-weight:600}
+  .badge{
+    display:inline-block;background:var(--ok);color:#fff;border-radius:999px;
+    padding:2px 12px;font-size:.82rem;font-weight:600;vertical-align:middle
+  }
+  section{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:20px 22px; margin-bottom:16px;
+  }
+  h2{font-size:1.12rem;margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  p{margin:0 0 12px}
+  p:last-child{margin-bottom:0}
+  ul{margin:0;padding-inline-start:22px}
+  li{margin-bottom:9px}
+  li:last-child{margin-bottom:0}
+  code{
+    background:rgba(127,127,127,.14);border-radius:6px;padding:1px 6px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;direction:ltr;display:inline-block
+  }
+  table{width:100%;border-collapse:collapse;margin:6px 0 0;font-size:.96rem}
+  th,td{text-align:right;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:rgba(127,127,127,.08);font-weight:600}
+  tr:last-child td{border-bottom:none}
+  td code{white-space:nowrap}
+  a{color:var(--accent)}
+  footer{color:var(--muted);font-size:.9rem;text-align:center;margin-top:26px}
+  .note{color:var(--muted);font-size:.92rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>سياسة الخصوصية — منظف الملفات <span class="note">(Photo Cleaner)</span> <span class="badge">يعمل بدون إنترنت</span></h1>
+  <div class="meta">
+    <span><b>آخر تحديث:</b> ٢١ ديسمبر ٢٠٢٦</span>
+    <span><b>معرّف الحزمة:</b> <code>org.photocleaner.app</code></span>
+  </div>
+</header>
+
+<section>
+  <h2>الملخص</h2>
+  <p>منظف الملفات تطبيق شخصي يعمل على جهازك بالكامل. لا يجمع أي بيانات، ولا يرسل أي شيء إلى أي مكان، ولا يحتوي على تتبع أو إعلانات أو حسابات.</p>
+</section>
+
+<section>
+  <h2>ما لا يفعله التطبيق</h2>
+  <ul>
+    <li>لا يطلب صلاحية الإنترنت (<code>android.permission.INTERNET</code>) أصلًا، فلا يستطيع إرسال أي بيانات حتى لو أراد.</li>
+    <li>لا يجمع تحليلات ولا تقارير أعطال ولا معرّفات إعلانية.</li>
+    <li>لا يرفع صورك أو فيديوهاتك أو مستنداتك إلى أي سيرفر.</li>
+    <li>لا يبيع أو يشارك أي بيانات مع أي طرف.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>ما يفعله التطبيق على جهازك</h2>
+  <ul>
+    <li>يقرأ مكتبة الوسائط لعرض الصور والفيديوهات وأحجامها وتواريخها، بعد منحك صلاحية القراءة.</li>
+    <li>يحسب بصمة SHA-256 لكل ملف لتحديد المكرر الحقيقي، وبصمة إدراكية (dHash) وتوزيع ألوان لتحديد النسخ المتشابهة.</li>
+    <li>يحتفظ بفهرس داخلي (مسارات الملفات وأحجامها وبصماتها وسلة المحذوفات) داخل مساحة التطبيق الخاصة على الجهاز فقط.</li>
+    <li>عند حذف ملف، ينقله إلى سلة نظام أندرويد (MediaStore Trash) بعد موافقتك في شاشة النظام، ويسجل بصمته للتحقق عند الاسترجاع.</li>
+    <li>عند استرجاع ملف، يعيد حساب البصمة ويقارنها بالمسجلة، ويبلغك لو لم تتطابق.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>الأذونات ولماذا</h2>
+  <table>
+    <thead><tr><th>الإذن</th><th>السبب</th></tr></thead>
+    <tbody>
+      <tr><td><code>READ_MEDIA_IMAGES</code></td><td>قراءة صور الجهاز لعرضها وفحصها (أندرويد 13 وأحدث)</td></tr>
+      <tr><td><code>READ_MEDIA_VIDEO</code></td><td>قراءة فيديوهات الجهاز لعرضها وفحصها (أندرويد 13 وأحدث)</td></tr>
+      <tr><td><code>READ_EXTERNAL_STORAGE</code> (حتى أندرويد 12)</td><td>نفس القراءة على الإصدارات الأقدم</td></tr>
+    </tbody>
+  </table>
+  <p class="note" style="margin-top:12px">التطبيق لا يطلب صلاحية كتابة على المكتبة، ولا صلاحية إنترنت، ولا صلاحية موقع أو جهات اتصال أو ميكروفون.</p>
+</section>
+
+<section>
+  <h2>المستندات</h2>
+  <p>عند اختيار مجلد مستندات، يقرأ التطبيق الملفات من المجلد الذي اخترته أنت فقط، ويحفظ صلاحية القراءة لهذا المجلد حتى تبقى متاحة بعد إعادة التشغيل.</p>
+</section>
+
+<section>
+  <h2>النسخ الاحتياطي</h2>
+  <p>النسخ الاحتياطي معطّل بقصد (<code>android:allowBackup="false"</code>)، لأن فهرس مسارات ملفاتك لا يجب أن ينتقل إلى نسخة سحابية أو إلى جهاز آخر من دون علمك.</p>
+</section>
+
+<section>
+  <h2>مدة الاحتفاظ وحذف البيانات</h2>
+  <ul>
+    <li>الفهرس وسجل العمليات يبقيان على جهازك حتى تحذف بيانات التطبيق أو تلغي تثبيته.</li>
+    <li>حذف بيانات التطبيق من إعدادات أندرويد يمسح الفهرس والسجل نهائيًا.</li>
+    <li>الملفات نفسها تبقى في مكتبتك أو في سلة النظام حسب ما اخترته أنت.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>الأطفال</h2>
+  <p>التطبيق أداة شخصية لصاحبه، وليس موجهًا للأطفال، ولا يجمع أي بيانات عن أي مستخدم.</p>
+</section>
+
+<section>
+  <h2>التغييرات على هذه السياسة</h2>
+  <p>أي تغيير في هذه السياسة يُنشر في هذه الصفحة مع تحديث تاريخه في الأعلى.</p>
+</section>
+
+<section>
+  <h2>التواصل</h2>
+  <p>لأي سؤال عن الخصوصية أو للإبلاغ عن مشكلة:</p>
+  <p><a href="https://github.com/elsayedabosama1-cmyk/photo-cleaner/issues" rel="noopener">https://github.com/elsayedabosama1-cmyk/photo-cleaner/issues</a></p>
+</section>
+
+<footer>سياسة الخصوصية — منظف الملفات (Photo Cleaner)</footer>
+
+</div>
+</body>
+</html>
