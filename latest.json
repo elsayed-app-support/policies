@@ -1,29 +1,23 @@
 {
-  "updated": "2026-12-21",
-  "apps": {
-    "mirsad": {
-      "version": "1.4.0",
-      "versionCode": 8,
-      "url": "https://github.com/elsayedabosama1-cmyk/mirsad/releases/tag/mirsad-apk",
-      "apk": "https://github.com/elsayedabosama1-cmyk/mirsad/releases/download/mirsad-apk/mirsad-1.4.0-8.apk"
-    },
-    "tagammu-gharbia": {
-      "version": "1.3.1",
-      "versionCode": 6,
-      "url": "https://github.com/elsayedabosama1-cmyk/tagammu-gharbia/releases/tag/tagammu-apk",
-      "apk": "https://github.com/elsayedabosama1-cmyk/tagammu-gharbia/releases/download/tagammu-apk/tagammu-gharbia-1.3.1-6.apk"
-    },
-    "photo-cleaner": {
-      "version": "1.4",
-      "versionCode": 11,
-      "url": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/tag/photo-cleaner-1.4-build11-ee5f2467",
-      "apk": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/download/photo-cleaner-1.4-build11-ee5f2467/photo-cleaner-1.4-build11-ee5f2467.apk"
-    },
-    "montage-studio": {
-      "version": "0.22.2",
-      "versionCode": 24,
-      "url": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/tag/MontageStudio-0.22.2-release-e0a9c379",
-      "apk": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/download/MontageStudio-0.22.2-release-e0a9c379/MontageStudio-0.22.2-release-e0a9c379.apk"
+    "updated": "2026-12-21",
+    "apps": {
+        "mirsad": {
+            "version": "1.4.0",
+            "versionCode": 8,
+            "url": "https://github.com/elsayedabosama1-cmyk/mirsad/releases/tag/mirsad-apk",
+            "apk": "https://github.com/elsayedabosama1-cmyk/mirsad/releases/download/mirsad-apk/mirsad-1.4.0-8.apk"
+        },
+        "tagammu-gharbia": {
+            "version": "1.3.1",
+            "versionCode": 6,
+            "url": "https://github.com/elsayedabosama1-cmyk/tagammu-gharbia/releases/tag/tagammu-apk",
+            "apk": "https://github.com/elsayedabosama1-cmyk/tagammu-gharbia/releases/download/tagammu-apk/tagammu-gharbia-1.3.1-6.apk"
+        },
+        "photo-cleaner": {
+            "version": "1.4",
+            "versionCode": 11,
+            "url": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/tag/photo-cleaner-1.4-build11-ee5f2467",
+            "apk": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/download/photo-cleaner-1.4-build11-ee5f2467/photo-cleaner-1.4-build11-ee5f2467.apk"
+        }
     }
-  }
 }
