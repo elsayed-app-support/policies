@@ -18,6 +18,12 @@
             "versionCode": 43,
             "url": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/tag/MontageStudio-0.24.6-release-43",
             "apk": "https://github.com/elsayedabosama1-cmyk/apk-releases/download/MontageStudio-0.24.6-release-43/MontageStudio-0.24.6-release-43.apk"
+        },
+        "mirsad": {
+            "version": "2.0.0",
+            "versionCode": 9,
+            "url": "https://github.com/elsayedabosama1-cmyk/mirsad-news/releases/tag/mirsad-v2.0.0-build9",
+            "apk": "https://github.com/elsayedabosama1-cmyk/mirsad-news/releases/download/mirsad-v2.0.0-build9/mirsad-2.0.0-9.apk"
         }
     }
 }
