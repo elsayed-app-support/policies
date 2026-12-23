@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "apps": {
         "tagammu-gharbia": {
             "version": "1.3.1",
@@ -20,10 +20,10 @@
             "apk": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/download/MontageStudio-0.24.6-release-43/MontageStudio-0.24.6-release-43.apk"
         },
         "mirsad": {
-            "version": "2.0.0",
+            "version": "2.0.0 (build 11)",
             "versionCode": 9,
-            "url": "https://github.com/elsayedabosama1-cmyk/mirsad-news/releases/tag/mirsad-v2.0.0-build9",
-            "apk": "https://github.com/elsayedabosama1-cmyk/mirsad-news/releases/download/mirsad-v2.0.0-build9/mirsad-2.0.0-9.apk"
+            "url": "https://github.com/elsayedabosama1-cmyk/mirsad-news/releases/tag/mirsad-v2.0.0-build11",
+            "apk": "https://github.com/elsayedabosama1-cmyk/mirsad-news/releases/download/mirsad-v2.0.0-build11/mirsad-2.0.0-11.apk"
         }
     }
 }
