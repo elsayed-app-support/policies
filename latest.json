@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-26",
-  "apps": {
-    "tagammu-gharbia": {
-      "version": "1.3.1",
-      "versionCode": 6,
-      "url": "https://github.com/elsayedabosama1-cmyk/tagammu-gharbia/releases/tag/tagammu-apk",
-      "apk": "https://github.com/elsayedabosama1-cmyk/tagammu-gharbia/releases/download/tagammu-apk/tagammu-gharbia-1.3.1-6.apk"
-    },
-    "photo-cleaner": {
-      "version": "1.5",
-      "versionCode": 12,
-      "url": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/tag/photo-cleaner-apk",
-      "apk": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/download/photo-cleaner-apk/photo-cleaner-1.5-12.apk",
-      "sha256": "682927007f031ed97b432baa08108a7645993142c58583e2175b7683b232a33c"
-    },
-    "montage-studio": {
-      "version": "0.24.6",
-      "versionCode": 43,
-      "url": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/tag/MontageStudio-0.24.6-release-43",
-      "apk": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/download/MontageStudio-0.24.6-release-43/MontageStudio-0.24.6-release-43.apk"
-    },
-    "mirsad": {
-      "version": "2.2.0 (build 13)",
-      "versionCode": 13,
-      "url": "https://github.com/elsayedabosama1-cmyk/mirsad-news/releases/tag/mirsad-v2.2.0-build13",
-      "apk": "https://github.com/elsayedabosama1-cmyk/mirsad-news/releases/download/mirsad-v2.2.0-build13/mirsad-2.2.0-13.apk",
-      "sha256": "0f4449c9d583ff6c2045f8170fc081a4024def5f974b205842677f71d12ead10"
-    }
-  }
+ "updated": "2026-12-26",
+ "apps": {
+ "tagammu-gharbia": {
+ "version": "1.3.1",
+ "versionCode": 6,
+ "url": "https://github.com/elsayedabosama1-cmyk/tagammu-gharbia/releases/tag/tagammu-apk",
+ "apk": "https://github.com/elsayedabosama1-cmyk/tagammu-gharbia/releases/download/tagammu-apk/tagammu-gharbia-1.3.1-6.apk"
+ },
+ "photo-cleaner": {
+ "version": "1.6",
+ "versionCode": 13,
+ "url": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/tag/photo-cleaner-apk",
+ "apk": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/download/photo-cleaner-apk/photo-cleaner-1.6-13.apk",
+ "sha256": "668a60d1566ba497ac3449013d00e4ea097dfdb02e7d3149fdddb70c43120beb"
+ },
+ "montage-studio": {
+ "version": "0.24.6",
+ "versionCode": 43,
+ "url": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/tag/MontageStudio-0.24.6-release-43",
+ "apk": "https://github.com/elsayedabosama1-cmyk/apk-releases/releases/download/MontageStudio-0.24.6-release-43/MontageStudio-0.24.6-release-43.apk"
+ },
+ "mirsad": {
+ "version": "2.2.0 (build 13)",
+ "versionCode": 13,
+ "url": "https://github.com/elsayedabosama1-cmyk/mirsad-news/releases/tag/mirsad-v2.2.0-build13",
+ "apk": "https://github.com/elsayedabosama1-cmyk/mirsad-news/releases/download/mirsad-v2.2.0-build13/mirsad-2.2.0-13.apk",
+ "sha256": "0f4449c9d583ff6c2045f8170fc081a4024def5f974b205842677f71d12ead10"
+ }
+ }
 }
