@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "apps": {
   "tagammu-gharbia": {
    "version": "1.3.1",
@@ -30,11 +30,11 @@
    "sha256": "0509cc1ce889c52a10ef58883a482116942f3646624063a486b0177ba4d33cc0"
   },
   "mersad-gold": {
-   "version": "3.5.0",
-   "versionCode": 19,
-   "url": "https://github.com/elsayed-app-support/mersad-gold/releases/tag/v3.5.0",
-   "apk": "https://github.com/elsayed-app-support/mersad-gold/releases/download/v3.5.0/mersad-gold-3.5.0-vc19-release.apk",
-   "sha256": "c1370b6c713b2468b84e60568254e5116640ae65bc5b8c851f3732af772ec00c"
+   "version": "3.6.0",
+   "versionCode": 20,
+   "url": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/tag/v3.6.0",
+   "apk": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/download/v3.6.0/mersad-gold-3.6.0-vc20-release.apk",
+   "sha256": "68041089462931efe3b2c027c2edb276e6c674741eada97032ee8a239d6951b3"
   },
   "personal-radar": {
    "version": "1.3.0",
