@@ -74,6 +74,13 @@
    "url": "https://github.com/elsayedabosama1-cmyk/amaan/releases/tag/amaan-child-v0.4.0-vc14",
    "apk": "https://github.com/elsayedabosama1-cmyk/amaan/releases/download/amaan-child-v0.4.0-vc14/amaan-child-0.4.0-vc14.apk",
    "sha256": "eaad9b3cb9fc6a2c942041a6b2429017db5ac5335a339660a3ce007d6d397f27"
+  },
+  "activity-command-center": {
+   "version": "1.0",
+   "versionCode": 1,
+   "url": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/tag/v1.0.0",
+   "apk": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/download/v1.0.0/command-center-1.0-vc1.apk",
+   "sha256": "c26c21c6ff8b3b893bc13367af6fd1416741b24857b843afd50d2ccdb479b96c"
   }
  }
 }
