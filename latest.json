@@ -21,11 +21,11 @@
    "apk": "https://github.com/elsayedabosama1-cmyk/montage-studio/releases/download/montage-apk/montage-studio-0.25.0-44.apk"
   },
   "mirsad": {
-   "version": "2.2.0 (build 14)",
-   "versionCode": 14,
-   "url": "https://github.com/elsayedabosama3/mirsad-news/releases/tag/mirsad-v2.2.0-build14",
-   "apk": "https://github.com/elsayedabosama3/mirsad-news/releases/download/mirsad-v2.2.0-build14/mirsad-2.2.0-14.apk",
-   "sha256": "1fb8dfbc2d0bbcf5a98e0741ee1c85e43f3125730c4e63c392c5bfde81c4b973"
+   "version": "2.2.0 (build 15)",
+   "versionCode": 15,
+   "url": "https://github.com/elsayedabosama3/mirsad-news/releases/tag/mirsad-v2.2.0-build15",
+   "apk": "https://github.com/elsayedabosama3/mirsad-news/releases/download/mirsad-v2.2.0-build15/mirsad-2.2.0-15.apk",
+   "sha256": "95397aedbab78bf59043d109a72a3eb3e2af8fff4d30b7b98e04ac3134494426"
   }
  }
 }
