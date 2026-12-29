@@ -30,11 +30,11 @@
    "sha256": "0509cc1ce889c52a10ef58883a482116942f3646624063a486b0177ba4d33cc0"
   },
   "mersad-gold": {
-   "version": "3.6.2",
-   "versionCode": 22,
-   "url": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/tag/v3.6.2",
-   "apk": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/download/v3.6.2/mersad-gold-3.6.2-vc22-release.apk",
-   "sha256": "6d7a488f09a92e247ed3ab00c54209ddb00523e86c711bd8d955b9cfa58dbd4b",
+   "version": "3.6.3",
+   "versionCode": 23,
+   "url": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/tag/v3.6.3",
+   "apk": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/download/v3.6.3/mersad-gold-3.6.3-vc23-release.apk",
+   "sha256": "d67bea6bdf36ac5265912876844083c8375042a50fd1f9c7db1e32abcc69b371",
    "description": "محلل مصنعيات الذهب — اعرف الفاتورة عادلة ولا لأ"
   },
   "personal-radar": {
