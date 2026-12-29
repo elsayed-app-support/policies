@@ -16,11 +16,11 @@
    "sha256": "084e4391d4f5390ac61dec20e86ed0114b158cef9ee05c2f8c577617337f91da"
   },
   "montage-studio": {
-   "version": "0.25.0",
-   "versionCode": 44,
+   "version": "0.26.0",
+   "versionCode": 45,
    "url": "https://github.com/elsayedabosama1-cmyk/montage-studio/releases/tag/montage-apk",
-   "apk": "https://github.com/elsayedabosama1-cmyk/montage-studio/releases/download/montage-apk/montage-studio-0.25.0-44.apk",
-   "sha256": "51ed2d19722c3a9f11e246f594a3b254887c99d8e951cde26dc60bd0d29f74a9"
+   "apk": "https://github.com/elsayedabosama1-cmyk/montage-studio/releases/download/montage-apk/montage-studio-0.26.0-45.apk",
+   "sha256": "138ca31da2c193527aed4136eb24f9f80a52b1bccdb0b6f326f07c39cd676cda"
   },
   "mirsad": {
    "version": "2.3.2 (build 20)",
