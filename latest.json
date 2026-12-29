@@ -34,7 +34,8 @@
    "versionCode": 21,
    "url": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/tag/v3.6.1",
    "apk": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/download/v3.6.1/mersad-gold-3.6.1-vc21-release.apk",
-   "sha256": "78dba6b545aa05a9aa54cbf7c307d86965be95cfbed93f7a39cb8599d8f57d0d"
+   "sha256": "78dba6b545aa05a9aa54cbf7c307d86965be95cfbed93f7a39cb8599d8f57d0d",
+   "description": "محلل مصنعيات الذهب — اعرف الفاتورة عادلة ولا لأ"
   },
   "personal-radar": {
    "version": "1.3.0",
