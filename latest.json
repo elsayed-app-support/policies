@@ -23,11 +23,11 @@
    "sha256": "51ed2d19722c3a9f11e246f594a3b254887c99d8e951cde26dc60bd0d29f74a9"
   },
   "mirsad": {
-   "version": "2.2.0 (build 17)",
-   "versionCode": 17,
-   "url": "https://github.com/elsayedabosama3/mirsad-news/releases/tag/mirsad-v2.2.0-build17",
-   "apk": "https://github.com/elsayedabosama3/mirsad-news/releases/download/mirsad-v2.2.0-build17/mirsad-2.2.0-17.apk",
-   "sha256": "0509cc1ce889c52a10ef58883a482116942f3646624063a486b0177ba4d33cc0"
+   "version": "2.3.2 (build 20)",
+   "versionCode": 20,
+   "url": "https://github.com/elsayedabosama3/mirsad-news/releases/tag/mirsad-v2.3.2-build20",
+   "apk": "https://github.com/elsayedabosama3/mirsad-news/releases/download/mirsad-v2.3.2-build20/mirsad-2.3.2-20.apk",
+   "sha256": "634a47a4db2baf01c5ae9c69f61f5f2f5bec53932128a44b327074d3468afbe3"
   },
   "mersad-gold": {
    "version": "3.6.3",
