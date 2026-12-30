@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "apps": {
   "tagammu-gharbia": {
    "version": "1.4.0",
@@ -9,11 +9,11 @@
    "sha256": "7ceeeb647d747fb96f3945779ea31ce736c45fcf2e99bace75554f91f0d4619f"
   },
   "photo-cleaner": {
-   "version": "1.6",
-   "versionCode": 14,
+   "version": "1.9",
+   "versionCode": 17,
    "url": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/tag/photo-cleaner-apk",
-   "apk": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/download/photo-cleaner-apk/photo-cleaner-1.6-14.apk",
-   "sha256": "084e4391d4f5390ac61dec20e86ed0114b158cef9ee05c2f8c577617337f91da"
+   "apk": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/download/photo-cleaner-apk/photo-cleaner-1.9-17.apk",
+   "sha256": "b98c3198aa4ab769bce8ea5212135395a5bf21ccc501715b48d6354a717ed39f"
   },
   "montage-studio": {
    "version": "0.26.0",
