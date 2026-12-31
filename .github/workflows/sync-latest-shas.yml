@@ -1,0 +1,102 @@
+name: sync latest.json sha256
+# يزامن بصمة كل APK في latest.json مع البصمة الحقيقية على GitHub.
+# من غير أي أسرار: كل المستودعات عامة، والبصمة بتتقرأ من GitHub API.
+# لو أصل اختفى أو اسمه اتغيّر (يعني الإصدار اتغيّر) بيفشل بصوت عالي ومايلمسش المانيفست.
+on:
+  schedule:
+    - cron: '7 * * * *'   # كل ساعة
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sync-latest-shas
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: مزامنة البصمات
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node --input-type=module - <<'JS'
+          import fs from 'node:fs';
+
+          const path = 'latest.json';
+          const manifest = JSON.parse(fs.readFileSync(path, 'utf8'));
+          const headers = { 'User-Agent': 'sync-latest-shas', Accept: 'application/vnd.github+json' };
+          if (process.env.GH_TOKEN) headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
+
+          const cache = new Map();
+          const problems = [];
+          const fixed = [];
+          const unchanged = [];
+
+          function parseAsset(url) {
+            const m = url.match(/^https:\/\/github\.com\/([^/]+)\/([^/]+)\/releases\/download\/([^/]+)\/([^/]+)$/);
+            return m ? { owner: m[1], repo: m[2], tag: m[3], asset: m[4] } : null;
+          }
+
+          for (const [app, v] of Object.entries(manifest.apps)) {
+            const p = parseAsset(v.apk || '');
+            if (!p) { problems.push(`${app}: apk ليس رابط أصل في إصدار`); continue; }
+            const key = `${p.owner}/${p.repo}@${p.tag}`;
+            if (!cache.has(key)) {
+              try {
+                const r = await fetch(`https://api.github.com/repos/${p.owner}/${p.repo}/releases/tags/${p.tag}`, { headers });
+                if (r.status === 404) cache.set(key, { missing: true });
+                else if (!r.ok) cache.set(key, { error: `HTTP ${r.status}` });
+                else cache.set(key, await r.json());
+              } catch (e) { cache.set(key, { error: e.message }); }
+            }
+            const rel = cache.get(key);
+            if (rel.missing) { problems.push(`${app}: الإصدار ${key} مش متاح (404) — الإصدار اتغيّر أو المستودع رجع خاص`); continue; }
+            if (rel.error) { problems.push(`${app}: فشل قراءة الإصدار ${key} (${rel.error})`); continue; }
+
+            const asset = (rel.assets || []).find(a => a.name === p.asset);
+            if (!asset) {
+              const have = (rel.assets || []).map(a => a.name).join(', ') || 'لا يوجد';
+              problems.push(`${app}: الأصل ${p.asset} مش موجود في ${key} (الموجود: ${have}) — الإصدار اتغيّر، المانيفست محتاج تحديث يدوي`);
+              continue;
+            }
+            const digest = (asset.digest || '').replace(/^sha256:/, '');
+            if (!digest) { problems.push(`${app}: GitHub مابلّغش بصمة للأصل ${p.asset}`); continue; }
+            if (digest === v.sha256) { unchanged.push(app); continue; }
+            fixed.push(`${app}: ${(v.sha256 || '(بدون)').slice(0, 12)}… -> ${digest.slice(0, 12)}…`);
+            v.sha256 = digest;
+          }
+
+          if (fixed.length) {
+            fs.writeFileSync(path, JSON.stringify(manifest, null, 1) + '\n');
+            console.log(`تم تصحيح ${fixed.length} بصمة:`);
+            for (const f of fixed) console.log('  ' + f);
+          } else {
+            console.log(`مفيش تصحيح — ${unchanged.length} تطبيق بصمتهم مطابقة.`);
+          }
+          fs.writeFileSync('sync-problems.txt', problems.join('\n'));
+          JS
+      - name: حفظ التصحيحات
+        run: |
+          if git diff --quiet latest.json; then
+            echo "latest.json مالوش تغيير — مش محتاج كوميت."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest.json
+          git commit -m "latest.json: مزامنة بصمات APK تلقائيًا مع الأصول المنشورة"
+          git pull --rebase origin main
+          git push
+      - name: تنبيه لو فيه مشكلة محتاجة تدخل يدوي
+        run: |
+          if [ -s sync-problems.txt ]; then
+            while IFS= read -r line; do echo "::error::$line"; done < sync-problems.txt
+            echo "فيه مشاكل في المانيفست محتاجة تحديث يدوي (شوف الرسائل فوق)."
+            exit 1
+          fi
+          echo "كل الأصول موجودة وبصماتها مطابقة."
