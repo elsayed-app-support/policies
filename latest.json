@@ -13,7 +13,7 @@
    "versionCode": 18,
    "url": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/tag/photo-cleaner-apk",
    "apk": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/download/photo-cleaner-apk/photo-cleaner-1.10-18.apk",
-   "sha256": "eef314ee5379dbcff75dcab14f19b1578a179ea751675dffe2dd8eeb931fd738"
+   "sha256": "6ac7e0f94ba30d70ebace7b776fa56824ad5e8fceca2989b8adbaebf2227de08"
   },
   "montage-studio": {
    "version": "0.26.1",
@@ -38,11 +38,11 @@
    "description": "محلل مصنعيات الذهب — اعرف الفاتورة عادلة ولا لأ"
   },
   "personal-radar": {
-   "version": "1.4.0",
-   "versionCode": 6,
+   "version": "2.0.7",
+   "versionCode": 14,
    "url": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/tag/personal-radar-apk",
-   "apk": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/download/personal-radar-apk/personal-radar-1.4.0-6.apk",
-   "sha256": "ad304d0d3bec6a1ec9276474056fdad564ca46784bae5d85da06e86246a3e24e"
+   "apk": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/download/personal-radar-apk/personal-radar-2.0.7-14.apk",
+   "sha256": "3943271711e6fb353aa7ccc9765bab70cdce28f3ea3011ce509387d7853b543b"
   },
   "hawiyat-almottasel": {
    "version": "2.2.0",
