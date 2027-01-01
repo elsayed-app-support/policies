@@ -128,13 +128,13 @@ footer{color:var(--muted);font-size:.9rem;text-align:center;margin-top:26px}
 <h3>الاحتفاظ والحذف</h3><p>الفهرس والسجل على جهازك لحد مسح بيانات التطبيق أو إلغاء التثبيت. الملفات نفسها بتفضل في مكتبتك أو سلة النظام حسب اختيارك.</p>
 </section>
 <section class="item" id="personal-assistant">
-<h2>المساعد الصوتي <code>personal-assistant (PWA)</code> <span class="kind">تطبيق</span> <span class="badge">منشور · مالك واحد</span></h2>
+<h2>المساعد الصوتي <code>personal-assistant (Android)</code> <span class="kind">تطبيق</span> <span class="badge">منشور · مالك واحد</span></h2>
 <p class="repo"><span style="color:var(--muted)">المستودع على GitHub: </span><a href="https://github.com/elsayedabosama1-cmyk/personal-assistant" dir="ltr">elsayedabosama1-cmyk/personal-assistant</a></p>
 <h3>التطبيق في سطر</h3><p>تطبيق شخصي: بتسجّل صوت أو تستورد ملف، بيتفرّغ بالعربي، ويتستخرج منه الالتزامات والأرقام، ويتعمل منها مهام بعد موافقتك.</p>
 <h3>البيانات اللي بيجمعها</h3><p>التسجيلات على جهازك، والتفريغ والالتزامات والمهام في قاعدة بيانات الخادم عشان توصلها من أي جهاز مسجّل. تسجيل الجهاز بمفتاح ٣٢ بايت، والخادم بيخزن بصمته بس.</p>
 <h3>اللي مش بيجمعه</h3><p>مفيش تسجيل في الخلفية ولا من غير ما تضغط تسجيل، ومفيش كاميرا ولا موقع، ومفيش SDK إعلانات أو تحليلات.</p>
-<h3>الأذونات وليه</h3><p>الميكروفون وقت التسجيل بس، ومحدود على التطبيق نفسه في ترويسة Permissions-Policy.</p>
-<h3>مكان التخزين</h3><p>الصوت في IndexedDB على جهازك، وبيتبعت للخادم مرة واحدة وقت التفريغ وبعدها بيتمسح. النصوص والمهام في قاعدة D1.</p>
+<h3>الأذونات وليه</h3><p>الميكروفون وقت التسجيل بس (بيتطلب لحظة ما تضغط تسجيل، مش عند فتح التطبيق). والإنترنت عشان التطبيق يوصل للخادم. التطبيق بيطلب الصلاحيتين دول بس.</p>
+<h3>مكان التخزين</h3><p>الصوت في ملفات خاصة بالتطبيق على جهازك (مش بيتزامن مع أي سحابة، والنسخ الاحتياطي مقفول)، وبيتبعت للخادم مرة واحدة وقت التفريغ وبعدها بيتمسح. النصوص والمهام في قاعدة D1.</p>
 <h3>مين بيشوفها</h3><p>المالك من الأجهزة المسجّلة بس. Cloudflare بتشغّل الخادم وقاعدة البيانات ونماذج التفريغ، والنموذج بيتعامل مع النص كبيانات ومش بينفّذ حاجة بنفسه.</p>
 <h3>الاحتفاظ والحذف</h3><p>التسجيلات لحد ما تحذفها من جهازك. النصوص والمهام لحد ما تحذفها من التطبيق.</p>
 </section>
@@ -326,13 +326,13 @@ footer{color:var(--muted);font-size:.9rem;text-align:center;margin-top:26px}
 <h3>Retention and deletion</h3><p>The index and log stay until you clear the app's data or uninstall. The files themselves stay in your library or the system trash, as you chose.</p>
 </section>
 <section class="item en" id="personal-assistant-en">
-<h2>Voice Assistant <code>personal-assistant (PWA)</code> <span class="kind">App</span> <span class="badge">Released · single owner</span></h2>
+<h2>Voice Assistant <code>personal-assistant (Android)</code> <span class="kind">App</span> <span class="badge">Released · single owner</span></h2>
 <p class="repo"><span style="color:var(--muted)">Repository on GitHub: </span><a href="https://github.com/elsayedabosama1-cmyk/personal-assistant" dir="ltr">elsayedabosama1-cmyk/personal-assistant</a></p>
 <h3>The app in one line</h3><p>A personal app: record audio or import a file, get an Arabic transcript, extract commitments and numbers, and create tasks after you approve them.</p>
 <h3>What it collects</h3><p>Recordings on your device; transcripts, commitments and tasks in the server database so you can reach them from any enrolled device. A device is enrolled with a 32-byte key, and the server stores only its hash.</p>
 <h3>What it does not collect</h3><p>No background recording and nothing recorded without you pressing record; no camera, no location, no advertising or analytics SDK.</p>
-<h3>Permissions and why</h3><p>The microphone while recording only, limited to the app itself in the Permissions-Policy header.</p>
-<h3>Where data is stored</h3><p>Audio in IndexedDB on your device; it is sent to the server once for transcription and then discarded. Transcripts and tasks live in D1.</p>
+<h3>Permissions and why</h3><p>The microphone while recording only (requested at the moment you press record, not when the app opens), and internet access to reach the server. Those two are the only permissions the app asks for.</p>
+<h3>Where data is stored</h3><p>Audio in app-private files on your device (never synced to any cloud; device backup is disabled); it is sent to the server once for transcription and then discarded. Transcripts and tasks live in D1.</p>
 <h3>Who can see it</h3><p>The owner from enrolled devices only. Cloudflare runs the server, database and transcription models; the model treats text as data and cannot act on its own.</p>
 <h3>Retention and deletion</h3><p>Recordings until you delete them on your device. Transcripts and tasks until you delete them in the app.</p>
 </section>
