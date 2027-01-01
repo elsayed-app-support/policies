@@ -9,11 +9,11 @@
    "sha256": "7ceeeb647d747fb96f3945779ea31ce736c45fcf2e99bace75554f91f0d4619f"
   },
   "photo-cleaner": {
-   "version": "1.9",
-   "versionCode": 17,
+   "version": "1.10",
+   "versionCode": 18,
    "url": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/tag/photo-cleaner-apk",
-   "apk": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/download/photo-cleaner-apk/photo-cleaner-1.9-17.apk",
-   "sha256": "b98c3198aa4ab769bce8ea5212135395a5bf21ccc501715b48d6354a717ed39f"
+   "apk": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/download/photo-cleaner-apk/photo-cleaner-1.10-18.apk",
+   "sha256": "eef314ee5379dbcff75dcab14f19b1578a179ea751675dffe2dd8eeb931fd738"
   },
   "montage-studio": {
    "version": "0.26.1",
