@@ -1,0 +1,171 @@
+name: refresh latest.json
+# يسحب آخر نسخة منشورة لكل تطبيق من GitHub API العام ويحدّث latest.json.
+# مفيش توكن عبر الحسابات ومفيش أسرار: المستودعات عامة، والتوكن هنا هو توكن المستودع ده بس.
+# لو الـAPI رجع خطأ أو مفيش إصدار: الملف مايتلمسش، وبيتطبع تحذير.
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refresh-latest
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: تحديث المانيفست من الإصدارات المنشورة
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import datetime, hashlib, json, os, re, struct, sys, urllib.error, urllib.request, zipfile
+
+          API = 'https://api.github.com'
+          H = {'Accept': 'application/vnd.github+json', 'User-Agent': 'refresh-latest'}
+          if os.environ.get('GH_TOKEN'):
+              H['Authorization'] = f"Bearer {os.environ['GH_TOKEN']}"
+
+          def call(url, raw=False):
+              req = urllib.request.Request(url, headers=H)
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  return r.read() if raw else json.loads(r.read())
+
+          # --- قراءة versionName/versionCode من AndroidManifest الثنائي جوه الـAPK ---
+          def apk_info(path):
+              d = zipfile.ZipFile(path).read('AndroidManifest.xml')
+              u16 = lambda o: struct.unpack_from('<H', d, o)[0]
+              u32 = lambda o: struct.unpack_from('<I', d, o)[0]
+              off, strs, out = 8, [], {}
+              while off < len(d):
+                  ctype, hsize, size = u16(off), u16(off + 2), u32(off + 4)
+                  if size == 0:
+                      break
+                  if ctype == 0x0001:
+                      count, flags, sstart = u32(off + 8), u32(off + 16), u32(off + 20)
+                      utf8, base = bool(flags & 0x100), off + sstart
+                      for i in range(count):
+                          p = base + u32(off + 28 + 4 * i)
+                          if utf8:
+                              l = u16(p); p += 3 if l & 0x80 else 2
+                              l2 = d[p]; p += 1
+                              if l2 & 0x80:
+                                  l2 = ((l2 & 0x7f) << 8) | d[p]; p += 1
+                              strs.append(d[p:p + l2].decode('utf-8', 'replace'))
+                          else:
+                              l = u16(p); p += 2
+                              if l & 0x8000:
+                                  l2 = u16(p); p += 2; l = ((l & 0x7fff) << 16) | l2
+                              strs.append(d[p:p + l * 2].decode('utf-16-le', 'replace'))
+                  elif ctype == 0x0102:
+                      if strs[u16(off + 20)] == 'manifest' and not out:
+                          acount, astart, astride = u16(off + 28), u16(off + 24), (u16(off + 26) or 20)
+                          for i in range(acount):
+                              a = off + 16 + astart + i * astride
+                              an, araw = strs[u32(a + 4)], u32(a + 8)
+                              dtype, data = d[a + 15], u32(a + 16)
+                              if an not in ('versionCode', 'versionName'):
+                                  continue
+                              if araw != 0xFFFFFFFF and araw < len(strs):
+                                  out[an] = strs[araw]
+                              elif dtype == 0x03 and data < len(strs):
+                                  out[an] = strs[data]
+                              elif dtype in (0x10, 0x11):
+                                  out[an] = data
+                  off += size
+              return out
+
+          manifest = json.load(open('latest.json', encoding='utf-8'))
+          today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+          changes, warnings = [], []
+
+          for app, entry in manifest['apps'].items():
+              m = re.match(r'^https://github\.com/([^/]+)/([^/]+)/releases/download/([^/]+)/(.+)$', entry.get('apk', ''))
+              if not m:
+                  warnings.append(f'{app}: رابط apk الحالي مش رابط أصل في إصدار — اتجاهل')
+                  continue
+              owner, repo, asset = m.group(1), m.group(2), m.group(4)
+              pm = re.match(r'^(.*?)(?=\d+\.\d+)', asset)
+              if not pm:
+                  warnings.append(f'{app}: مش قادر أستنتج بادئة اسم الملف من {asset} — اتجاهل')
+                  continue
+              prefix = pm.group(1)
+              try:
+                  releases = call(f'{API}/repos/{owner}/{repo}/releases?per_page=10')
+              except urllib.error.HTTPError as e:
+                  warnings.append(f'{app}: قراءة إصدارات {owner}/{repo} رجعت HTTP {e.code} — الملف ما اتلمسش')
+                  continue
+              except Exception as e:
+                  warnings.append(f'{app}: فشل قراءة إصدارات {owner}/{repo} ({e}) — الملف ما اتلمسش')
+                  continue
+              candidates = []
+              for rel in releases:
+                  if rel.get('draft'):
+                      continue
+                  for a in rel.get('assets', []):
+                      if a['name'].startswith(prefix) and a['name'].endswith('.apk'):
+                          candidates.append((a['created_at'], rel, a))
+              if not candidates:
+                  warnings.append(f'{app}: مفيش أصل APK منشور اسمه يبدأ بـ{prefix} في {owner}/{repo} — اتجاهل')
+                  continue
+              candidates.sort(key=lambda c: c[0], reverse=True)
+              _, rel, best = candidates[0]
+              try:
+                  blob = call(best['browser_download_url'], raw=True)
+              except Exception as e:
+                  warnings.append(f'{app}: تنزيل {best["name"]} فشل ({e}) — اتجاهل')
+                  continue
+              tmp = '/tmp/' + re.sub(r'[^A-Za-z0-9._-]', '_', best['name'])
+              open(tmp, 'wb').write(blob)
+              digest = hashlib.sha256(blob).hexdigest()
+              gh_digest = (best.get('digest') or '').replace('sha256:', '')
+              if gh_digest and gh_digest != digest:
+                  warnings.append(f'{app}: بصمة GitHub للأصل مش مطابقة للملف اللي نزّلته ({gh_digest[:12]}… / {digest[:12]}…) — اتجاهل')
+                  continue
+              try:
+                  info = apk_info(tmp)
+              except Exception as e:
+                  warnings.append(f'{app}: مش قادر أقرا {best["name"]} ({e}) — اتجاهل')
+                  continue
+              vc, vn = info.get('versionCode'), info.get('versionName')
+              if not isinstance(vc, int) or not vn:
+                  warnings.append(f'{app}: versionName/versionCode مش مقروءين من {best["name"]} — اتجاهل')
+                  continue
+              if isinstance(entry.get('versionCode'), int) and vc < entry['versionCode']:
+                  warnings.append(f'{app}: المنشور {vn} (vc{vc}) أقدم من اللي في المانيفست (vc{entry["versionCode"]}) — مش هننزل بيه')
+                  continue
+              new = {'version': vn, 'versionCode': vc, 'url': rel['html_url'],
+                     'apk': best['browser_download_url'], 'sha256': digest}
+              if all(entry.get(k) == v for k, v in new.items()):
+                  print(f'{app}: مطابق للمنشور ({vn}/vc{vc})')
+                  continue
+              changes.append(f'{app}: {entry.get("version")}/vc{entry.get("versionCode")} -> {vn}/vc{vc}')
+              entry.update(new)
+              print(f'{app}: اتحدّث إلى {vn}/vc{vc}')
+
+          for w in warnings:
+              print(f'::warning::{w}')
+          if changes:
+              manifest['updated'] = today
+              open('latest.json', 'w', encoding='utf-8').write(json.dumps(manifest, ensure_ascii=False, indent=1) + '\n')
+              msg = 'latest.json: ' + '; '.join(changes) + f' — {today}'
+              open('commit-msg.txt', 'w', encoding='utf-8').write(msg)
+              print(f'\n{len(changes)} تغيير، هيتكومت.')
+          else:
+              print('\nمفيش تغيير — مش هيتعمل كوميت.')
+          PY
+      - name: كوميت التغييرات
+        run: |
+          if git diff --quiet latest.json; then
+            echo "latest.json مالوش تغيير."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest.json
+          git commit -m "$(cat commit-msg.txt)"
+          git pull --rebase origin main
+          git push
