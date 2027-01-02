@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "apps": {
   "tagammu-gharbia": {
    "version": "1.4.0",
@@ -38,11 +38,11 @@
    "description": "محلل مصنعيات الذهب — اعرف الفاتورة عادلة ولا لأ"
   },
   "personal-radar": {
-   "version": "2.0.7",
-   "versionCode": 14,
+   "version": "2.0.16",
+   "versionCode": 23,
    "url": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/tag/personal-radar-apk",
-   "apk": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/download/personal-radar-apk/personal-radar-2.0.7-14.apk",
-   "sha256": "2fb1d9372107fd5b95968717c07f0da24e2af778f09b65bffadc39e58e2533ae"
+   "apk": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/download/personal-radar-apk/personal-radar-2.0.16-23.apk",
+   "sha256": "d98a66393c8abe69ca400f07269e21ceed83f654d8253ac569931064210e0fe3"
   },
   "hawiyat-almottasel": {
    "version": "2.2.0",
@@ -87,11 +87,11 @@
    "sha256": "41d7ca46563fc882d108b4f7745666be80eb8ef640e637af91cc1f05fd7c9fe0"
   },
   "personal-assistant": {
-   "version": "1.0.1",
-   "versionCode": 2,
-   "url": "https://github.com/elsayedabosama1-cmyk/personal-assistant/releases/tag/v1.0.1",
-   "apk": "https://github.com/elsayedabosama1-cmyk/personal-assistant/releases/download/v1.0.1/PersonalAssistant-1.0.1-vc2.apk",
-   "sha256": "f9c942dc40bbeb9525f0d350ccf14622804165ba9f420dbefe3cc4bf37ff7949"
+   "version": "2.1.0",
+   "versionCode": 13,
+   "url": "https://github.com/elsayedabosama1-cmyk/personal-assistant/releases/tag/android-2.1.0",
+   "apk": "https://github.com/elsayedabosama1-cmyk/personal-assistant/releases/download/android-2.1.0/PersonalAssistant-2.1.0-vc13.apk",
+   "sha256": "b25bb146e3d3a222dfa33ef976376a05885ff3298175fe5aa1a3551723b04b75"
   }
  }
 }
