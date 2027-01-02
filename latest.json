@@ -59,24 +59,24 @@
    "sha256": "1ec13ef0cb35b2a5ab996b36a7d3a37d6f76248d05916e363de77aca784b3c6a"
   },
   "amaan-parent": {
-   "version": "1.3.1",
-   "versionCode": 13,
-   "url": "https://github.com/elsayedabosama1-cmyk/amaan/releases/tag/amaan-parent-v1.3.1-vc13",
-   "apk": "https://github.com/elsayedabosama1-cmyk/amaan/releases/download/amaan-parent-v1.3.1-vc13/amaan-parent-1.3.1-vc13.apk",
-   "sha256": "fe7de4b81c32820834d7490df82625ee99d52801181ac44e610bf1c11cbf8db3"
+   "version": "1.3.2",
+   "versionCode": 14,
+   "url": "https://github.com/elsayedabosama1-cmyk/amaan/releases/tag/amaan-parent-v1.3.2-vc14",
+   "apk": "https://github.com/elsayedabosama1-cmyk/amaan/releases/download/amaan-parent-v1.3.2-vc14/amaan-parent-1.3.2-vc14.apk",
+   "sha256": "8054c3549eb61893cb26b0f743b027fd8506ebe0a64f3828515949d9757e74f3"
   },
   "amaan-child": {
-   "version": "0.4.0",
-   "versionCode": 14,
-   "url": "https://github.com/elsayedabosama1-cmyk/amaan/releases/tag/amaan-child-v0.4.0-vc14",
-   "apk": "https://github.com/elsayedabosama1-cmyk/amaan/releases/download/amaan-child-v0.4.0-vc14/amaan-child-0.4.0-vc14.apk",
-   "sha256": "eaad9b3cb9fc6a2c942041a6b2429017db5ac5335a339660a3ce007d6d397f27"
+   "version": "0.4.1",
+   "versionCode": 15,
+   "url": "https://github.com/elsayedabosama1-cmyk/amaan/releases/tag/amaan-child-v0.4.1-vc15",
+   "apk": "https://github.com/elsayedabosama1-cmyk/amaan/releases/download/amaan-child-v0.4.1-vc15/amaan-child-0.4.1-vc15.apk",
+   "sha256": "e540a5d82fe5a8b9e7064abc95822408c46b39431d8adf46216ae4ac7bbe5638"
   },
   "activity-command-center": {
    "version": "2.2.2",
    "versionCode": 16,
-   "url": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/tag/command-center-2.2.2",
-   "apk": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/download/command-center-2.2.2/command-center-2.2.2-vc16.apk",
+   "url": "https://github.com/elsayedabosama2/activity-command-center/releases/tag/command-center-2.2.2",
+   "apk": "https://github.com/elsayedabosama2/activity-command-center/releases/download/command-center-2.2.2/command-center-2.2.2-vc16.apk",
    "sha256": "b8bedce2340ddf23b27c37651aef4360e24258d3ac1d02babe56f74e948c918b"
   },
   "personal-assistant": {
