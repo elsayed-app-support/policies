@@ -80,11 +80,11 @@
    "sha256": "eaad9b3cb9fc6a2c942041a6b2429017db5ac5335a339660a3ce007d6d397f27"
   },
   "activity-command-center": {
-   "version": "2.1.1",
-   "versionCode": 6,
-   "url": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/tag/command-center-2.1.1",
-   "apk": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/download/command-center-2.1.1/command-center-2.1.1.apk",
-   "sha256": "5bd4f8c9c5faadc0e5f2dd88c64578455d7df4e53e603d711cb961fa278eb044"
+   "version": "2.1.2",
+   "versionCode": 7,
+   "url": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/tag/command-center-2.1.2",
+   "apk": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/download/command-center-2.1.2/command-center-2.1.2.apk",
+   "sha256": "42c1252ae0575e1b97c11a0d2a01cc2fbbc32aa0474ba26a667388c27e9c6b5a"
   },
   "personal-assistant": {
    "version": "2.1.0",
