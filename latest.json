@@ -6,14 +6,14 @@
    "versionCode": 8,
    "url": "https://github.com/elsayedabosama1-cmyk/tagammu-gharbia/releases/tag/tagammu-apk",
    "apk": "https://github.com/elsayedabosama1-cmyk/tagammu-gharbia/releases/download/tagammu-apk/tagammu-gharbia-1.4.0-8.apk",
-   "sha256": "7ceeeb647d747fb96f3945779ea31ce736c45fcf2e99bace75554f91f0d4619f"
+   "sha256": "76e6ed70cfcbec89f9337ffc419558d079762191000d727ea6971f465febb37f"
   },
   "photo-cleaner": {
-   "version": "1.10",
-   "versionCode": 18,
+   "version": "1.12",
+   "versionCode": 20,
    "url": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/tag/photo-cleaner-apk",
-   "apk": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/download/photo-cleaner-apk/photo-cleaner-1.10-18.apk",
-   "sha256": "df0bbb70e4072964837f7ba8f63c64ea5714c46ca9255fdea2139d2b9e944f5d"
+   "apk": "https://github.com/elsayedabosama1-cmyk/photo-cleaner/releases/download/photo-cleaner-apk/photo-cleaner-1.12-20.apk",
+   "sha256": "87c6ba6dbbf7f42f978d95ecb6b352cedc6ef315dd6cbc32cb4f47beea5a34af"
   },
   "montage-studio": {
    "version": "0.26.1",
@@ -73,11 +73,11 @@
    "sha256": "eaad9b3cb9fc6a2c942041a6b2429017db5ac5335a339660a3ce007d6d397f27"
   },
   "activity-command-center": {
-   "version": "2.1.2",
-   "versionCode": 7,
-   "url": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/tag/command-center-2.1.2",
-   "apk": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/download/command-center-2.1.2/command-center-2.1.2.apk",
-   "sha256": "42c1252ae0575e1b97c11a0d2a01cc2fbbc32aa0474ba26a667388c27e9c6b5a"
+   "version": "2.2.0",
+   "versionCode": 8,
+   "url": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/tag/command-center-2.2.0",
+   "apk": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/download/command-center-2.2.0/command-center-2.2.0.apk",
+   "sha256": "f6ba805fbaecd5ab4a18376f0b6ba154361fc5b8e1379077b4f7eece1bf543d1"
   },
   "personal-assistant": {
    "version": "2.1.0",
