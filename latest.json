@@ -38,11 +38,11 @@
    "description": "محلل مصنعيات الذهب — اعرف الفاتورة عادلة ولا لأ"
   },
   "personal-radar": {
-   "version": "2.0.16",
-   "versionCode": 23,
+   "version": "2.0.18",
+   "versionCode": 25,
    "url": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/tag/personal-radar-apk",
-   "apk": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/download/personal-radar-apk/personal-radar-2.0.16-23.apk",
-   "sha256": "f150416f3e23f3305550b69d632acbd3457a755140667f1fd15e05a251498f72"
+   "apk": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/download/personal-radar-apk/personal-radar-2.0.18-25.apk",
+   "sha256": "735fc984be77ec3f8b663f1b253311f4bec6a576503854fdc365fa3665624bae"
   },
   "hawiyat-almottasel": {
    "version": "2.2.0",
@@ -80,11 +80,11 @@
    "sha256": "eaad9b3cb9fc6a2c942041a6b2429017db5ac5335a339660a3ce007d6d397f27"
   },
   "activity-command-center": {
-   "version": "1.2.1",
-   "versionCode": 4,
-   "url": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/tag/v1.2.1",
-   "apk": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/download/v1.2.1/command-center-1.2.1-vc4.apk",
-   "sha256": "41d7ca46563fc882d108b4f7745666be80eb8ef640e637af91cc1f05fd7c9fe0"
+   "version": "2.1.1",
+   "versionCode": 6,
+   "url": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/tag/command-center-2.1.1",
+   "apk": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/download/command-center-2.1.1/command-center-2.1.1.apk",
+   "sha256": "5bd4f8c9c5faadc0e5f2dd88c64578455d7df4e53e603d711cb961fa278eb044"
   },
   "personal-assistant": {
    "version": "2.1.0",
