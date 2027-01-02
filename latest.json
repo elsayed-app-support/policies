@@ -44,13 +44,6 @@
    "apk": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/download/personal-radar-apk/personal-radar-2.0.19-26.apk",
    "sha256": "0fa67116f875f672743323db747b61c73a885fdf9f75a65ae40c0d82229da756"
   },
-  "hawiyat-almottasel": {
-   "version": "2.2.0",
-   "versionCode": 5,
-   "url": "https://github.com/elsayedabosama1-cmyk/hawiyat-almottasel/releases/tag/v2.2.0",
-   "apk": "https://github.com/elsayedabosama1-cmyk/hawiyat-almottasel/releases/download/v2.2.0/hawiyat-2.2.0-5-release.apk",
-   "sha256": "ed5cb74f8925d793fef27e0416d54327187994c184390617fa8be3f3d4e4ef67"
-  },
   "creative-gpt-studio": {
    "version": "1.0.2",
    "versionCode": 3,
