@@ -23,7 +23,7 @@
    "sha256": "d35b6ee6dca2f1b6f2729acc3bf15bbb77bddd37085d16a8690e2a7dc192b475"
   },
   "mirsad": {
-   "version": "3.1.1 (build 23)",
+   "version": "3.1.1",
    "versionCode": 23,
    "url": "https://github.com/elsayedabosama3/mirsad-news/releases/tag/mirsad-v3.1.1-build23",
    "apk": "https://github.com/elsayedabosama3/mirsad-news/releases/download/mirsad-v3.1.1-build23/mirsad-3.1.1-23.apk",
@@ -42,7 +42,7 @@
    "versionCode": 26,
    "url": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/tag/personal-radar-apk",
    "apk": "https://github.com/elsayedabosama1-cmyk/personal-radar/releases/download/personal-radar-apk/personal-radar-2.0.19-26.apk",
-   "sha256": "9959736249cef51ba8b131f5a16b952634225c0accaad54f7c795b8e73b3ed86"
+   "sha256": "0fa67116f875f672743323db747b61c73a885fdf9f75a65ae40c0d82229da756"
   },
   "hawiyat-almottasel": {
    "version": "2.2.0",
