@@ -30,11 +30,11 @@
    "sha256": "955679d1935ccc23cf75708f271e23f4ecd9fa5ef2249bddf275415998df3935"
   },
   "mersad-gold": {
-   "version": "3.6.4",
-   "versionCode": 24,
-   "url": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/tag/v3.6.4",
-   "apk": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/download/v3.6.4/mersad-gold-3.6.4-vc24.apk",
-   "sha256": "7077bdbe0b953a2b3d4710d7eb521ba85c59e13074c35433f774dcdc8bddee6b",
+   "version": "3.7.0",
+   "versionCode": 25,
+   "url": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/tag/v3.7.0",
+   "apk": "https://github.com/elsayedabosama1-cmyk/mersad-gold/releases/download/v3.7.0/mersad-gold-3.7.0-vc25.apk",
+   "sha256": "6d2b9b5d41433135a26759895c3e6be2432197b18b586d48575517888228c1a0",
    "description": "محلل مصنعيات الذهب — اعرف الفاتورة عادلة ولا لأ"
   },
   "personal-radar": {
@@ -73,11 +73,11 @@
    "sha256": "eaad9b3cb9fc6a2c942041a6b2429017db5ac5335a339660a3ce007d6d397f27"
   },
   "activity-command-center": {
-   "version": "2.2.0",
-   "versionCode": 8,
-   "url": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/tag/command-center-2.2.0",
-   "apk": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/download/command-center-2.2.0/command-center-2.2.0.apk",
-   "sha256": "f6ba805fbaecd5ab4a18376f0b6ba154361fc5b8e1379077b4f7eece1bf543d1"
+   "version": "2.2.2",
+   "versionCode": 16,
+   "url": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/tag/command-center-2.2.2",
+   "apk": "https://github.com/elsayedabosama1-cmyk/activity-command-center/releases/download/command-center-2.2.2/command-center-2.2.2-vc16.apk",
+   "sha256": "b8bedce2340ddf23b27c37651aef4360e24258d3ac1d02babe56f74e948c918b"
   },
   "personal-assistant": {
    "version": "2.1.0",
